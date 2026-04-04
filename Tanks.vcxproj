@@ -45,14 +45,17 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(SolutionDir)build\bin\</OutDir>
-    <IntDir>$(SolutionDir)build\obj\</IntDir>
-    <IncludePath>E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\include;$(IncludePath)</IncludePath>
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)_obj\</IntDir>
+    <IncludePath>$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)resources\SDL;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <OutDir>$(SolutionDir)build\bin\</OutDir>
-    <IntDir>$(SolutionDir)build\obj\</IntDir>
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)_obj\</IntDir>
+    <IncludePath>$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\include;$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)resources\SDL;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
@@ -72,12 +75,10 @@
     <PostBuildEvent>
       <Command>mkdir "$(OutDir)stages" 2&gt;nul
 mkdir "$(OutDir)sounds" 2&gt;nul
-mkdir "$(OutDir)font" 2&gt;nul
-mkdir "$(OutDir)textures" 2&gt;nul
 xcopy /E /Y "$(ProjectDir)resources\stages" "$(OutDir)stages\" 2&gt;nul
 xcopy /E /Y "$(ProjectDir)resources\sounds" "$(OutDir)sounds\" 2&gt;nul
-xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)font\" 2&gt;nul
-xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)textures\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
@@ -103,12 +104,10 @@ xcopy /Y "$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\bin\*.d
     <PostBuildEvent>
       <Command>mkdir "$(OutDir)stages" 2&gt;nul
 mkdir "$(OutDir)sounds" 2&gt;nul
-mkdir "$(OutDir)font" 2&gt;nul
-mkdir "$(OutDir)textures" 2&gt;nul
 xcopy /E /Y "$(ProjectDir)resources\stages" "$(OutDir)stages\" 2&gt;nul
 xcopy /E /Y "$(ProjectDir)resources\sounds" "$(OutDir)sounds\" 2&gt;nul
-xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)font\" 2&gt;nul
-xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)textures\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
 xcopy /Y "$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul

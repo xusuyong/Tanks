@@ -38,9 +38,6 @@
     <ClCompile Include="src\engine\sdl\sdl_engine.cpp">
       <Filter>engine\sdl</Filter>
     </ClCompile>
-    <ClCompile Include="src\engine\sdl\sdl_event_mapper.cpp">
-      <Filter>engine\sdl</Filter>
-    </ClCompile>
     <ClCompile Include="src\engine\sdl\sdl_renderer.cpp">
       <Filter>engine\sdl</Filter>
     </ClCompile>
@@ -74,9 +71,6 @@
     <ClCompile Include="src\objects\tank\enemy\enemy_destroyed_state.cpp">
       <Filter>objects\tank\enemy</Filter>
     </ClCompile>
-    <ClCompile Include="src\engine\engine.cpp">
-      <Filter>objects\tank\enemy</Filter>
-    </ClCompile>
     <ClCompile Include="src\objects\tank\bullet.cpp">
       <Filter>objects\tank</Filter>
     </ClCompile>
@@ -103,12 +97,6 @@
     </ClCompile>
     <ClCompile Include="src\engine\state_machine\state.cpp">
       <Filter>engine\state_machine</Filter>
-    </ClCompile>
-    <ClCompile Include="src\engine\renderer.cpp">
-      <Filter>engine</Filter>
-    </ClCompile>
-    <ClCompile Include="src\engine\sound_manager.cpp">
-      <Filter>engine</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

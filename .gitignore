@@ -4,3 +4,4 @@ doc
 build
 .DS_Store
 .vs
+x64/
