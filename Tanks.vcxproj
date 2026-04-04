@@ -47,6 +47,7 @@
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)build\bin\</OutDir>
     <IntDir>$(SolutionDir)build\obj\</IntDir>
+    <IncludePath>E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\include;E:\xsy\cppcode\VSCodeProject\Tanks\resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\include;$(IncludePath)</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
@@ -135,15 +136,11 @@ xcopy /Y "$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\bin\*.d
     <ClCompile Include="src\objects\tank\enemy\enemy_alive_state.cpp" />
     <ClCompile Include="src\objects\tank\enemy\enemy_creating_state.cpp" />
     <ClCompile Include="src\objects\tank\enemy\enemy_destroyed_state.cpp" />
-    <ClCompile Include="src\engine\engine.cpp" />
-    <ClCompile Include="src\engine\renderer.cpp" />
-    <ClCompile Include="src\engine\sound_manager.cpp" />
     <ClCompile Include="src\engine\state_machine\state.cpp" />
     <ClCompile Include="src\engine\state_machine\state_machine.cpp" />
     <ClCompile Include="src\engine\sdl\sdl_engine.cpp" />
     <ClCompile Include="src\engine\sdl\sdl_renderer.cpp" />
     <ClCompile Include="src\engine\sdl\sdl_sound_manager.cpp" />
-    <ClCompile Include="src\engine\sdl\sdl_event_mapper.cpp" />
     <ClCompile Include="src\app_state\menu.cpp" />
     <ClCompile Include="src\app_state\stage_select.cpp" />
     <ClCompile Include="src\app_state\scores.cpp" />

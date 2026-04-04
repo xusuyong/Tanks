@@ -158,7 +158,7 @@ void Tank::collide(Rect &intersect_rect)
 
 Point Tank::center() const
 {
-    return {pos_x + dest_rect.w / 2, pos_y + dest_rect.h / 2};
+    return {(int)(pos_x + dest_rect.w / 2), (int)(pos_y + dest_rect.h / 2)};
 }
 
 bool Tank::alive() const

@@ -294,7 +294,7 @@ bool StageEnvironment::checkCollisionWithEagle(Rect &rect)
 
 Point StageEnvironment::getEagleCenter() const
 {
-    return {m_eagle->pos_x + (int)(m_eagle->dest_rect.w / 2), m_eagle->pos_y + (int)(m_eagle->dest_rect.h / 2)};
+    return {(int)(m_eagle->pos_x + m_eagle->dest_rect.w / 2), (int)(m_eagle->pos_y + m_eagle->dest_rect.h / 2)};
 }
 
 void StageEnvironment::checkCollisionTankWithEnteringEnv(Tank *tank, Uint32 dt)
