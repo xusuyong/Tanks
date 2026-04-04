@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\app.cpp" />
+    <ClCompile Include="src\appconfig.cpp" />
+    <ClCompile Include="src\spriteconfig.cpp" />
+    <ClCompile Include="src\app_state\menu.cpp">
+      <Filter>app_state</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\scores.cpp">
+      <Filter>app_state</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\stage_select.cpp">
+      <Filter>app_state</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game_starting_state.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game_playing_state.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game_pause_state.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game_level_ending_state.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\game_game_over_state.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app_state\game\stage_environment.cpp">
+      <Filter>app_state\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\sdl\sdl_engine.cpp">
+      <Filter>engine\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\sdl\sdl_event_mapper.cpp">
+      <Filter>engine\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\sdl\sdl_renderer.cpp">
+      <Filter>engine\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\sdl\sdl_sound_manager.cpp">
+      <Filter>engine\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\player\player.cpp">
+      <Filter>objects\tank\player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\player\player_alive_state.cpp">
+      <Filter>objects\tank\player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\player\player_creating_state.cpp">
+      <Filter>objects\tank\player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\player\player_destroyed_state.cpp">
+      <Filter>objects\tank\player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\player\player_preview_state.cpp">
+      <Filter>objects\tank\player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\enemy\enemy.cpp">
+      <Filter>objects\tank\enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\enemy\enemy_alive_state.cpp">
+      <Filter>objects\tank\enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\enemy\enemy_creating_state.cpp">
+      <Filter>objects\tank\enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\enemy\enemy_destroyed_state.cpp">
+      <Filter>objects\tank\enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\engine.cpp">
+      <Filter>objects\tank\enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\bullet.cpp">
+      <Filter>objects\tank</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\tank.cpp">
+      <Filter>objects\tank</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\tank\tank_effect.cpp">
+      <Filter>objects\tank</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\bonus.cpp">
+      <Filter>objects</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\brick.cpp">
+      <Filter>objects</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\eagle.cpp">
+      <Filter>objects</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objects\object.cpp">
+      <Filter>objects</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\state_machine\state_machine.cpp">
+      <Filter>engine\state_machine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\state_machine\state.cpp">
+      <Filter>engine\state_machine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\renderer.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\engine\sound_manager.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app.h" />
+    <ClInclude Include="src\appconfig.h" />
+    <ClInclude Include="src\spriteconfig.h" />
+    <ClInclude Include="src\soundconfig.h" />
+    <ClInclude Include="src\app_state\menu.h">
+      <Filter>app_state</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app_state\scores.h">
+      <Filter>app_state</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app_state\appstate.h">
+      <Filter>app_state</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app_state\stage_select.h">
+      <Filter>app_state</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app_state\game\game.h">
+      <Filter>app_state\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app_state\game\stage_environment.h">
+      <Filter>app_state\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\engine.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\renderer.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\interactive_component.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\sound_manager.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\sdl\sdl_engine.h">
+      <Filter>engine\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\sdl\sdl_event_mapper.h">
+      <Filter>engine\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\sdl\sdl_renderer.h">
+      <Filter>engine\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\sdl\sdl_sound_manager.h">
+      <Filter>engine\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\data\data.h">
+      <Filter>engine\data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\data\error.h">
+      <Filter>engine\data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\data\event.h">
+      <Filter>engine\data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\data\font_size.h">
+      <Filter>engine\data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\data\keycode.h">
+      <Filter>engine\data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\player\player.h">
+      <Filter>objects\tank\player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\enemy\enemy.h">
+      <Filter>objects\tank\enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\bullet.h">
+      <Filter>objects\tank</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\direction.h">
+      <Filter>objects\tank</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\moving_state.h">
+      <Filter>objects\tank</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\tank.h">
+      <Filter>objects\tank</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\tank\tank_effect.h">
+      <Filter>objects\tank</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\bonus.h">
+      <Filter>objects</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\brick.h">
+      <Filter>objects</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\eagle.h">
+      <Filter>objects</Filter>
+    </ClInclude>
+    <ClInclude Include="src\objects\object.h">
+      <Filter>objects</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\state_machine\state_machine.h">
+      <Filter>engine\state_machine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\state_machine\state.h">
+      <Filter>engine\state_machine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\engine\state_machine\context_state.h">
+      <Filter>engine\state_machine</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="app_state">
+      <UniqueIdentifier>{9d3d8102-0dfd-4a66-b911-41f99b661847}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="app_state\game">
+      <UniqueIdentifier>{92cadeeb-ed89-4af2-b488-a811a5a3c05e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="engine">
+      <UniqueIdentifier>{ff4ec492-3d4f-44a2-807e-8b9ff22d648d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="objects">
+      <UniqueIdentifier>{566489dd-5553-4b53-9285-e340ce885b48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="engine\data">
+      <UniqueIdentifier>{2cfeb96d-e0fd-4ec0-b4c1-ec85f1288e1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="engine\sdl">
+      <UniqueIdentifier>{f849f3ca-3be0-43be-924d-a28dafc093da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="engine\state_machine">
+      <UniqueIdentifier>{e51274af-ef16-44f7-8d19-a92a2fa5ab7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="objects\tank">
+      <UniqueIdentifier>{54beb852-4248-4397-b757-55fea6457af0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="objects\tank\enemy">
+      <UniqueIdentifier>{14880d90-848b-41cc-90c3-8650d98e4a4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="objects\tank\player">
+      <UniqueIdentifier>{5c276017-afb8-4a0c-b967-6211a9217bb5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
