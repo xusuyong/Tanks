@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Tanks</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(SolutionDir)build\bin\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(SolutionDir)build\bin\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(SolutionDir)include\SDL2;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL2main.lib;SDL2.lib;SDL2_image.lib;SDL2_ttf.lib;SDL2_mixer.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>mkdir "$(OutDir)stages" 2&gt;nul
+mkdir "$(OutDir)sounds" 2&gt;nul
+mkdir "$(OutDir)font" 2&gt;nul
+mkdir "$(OutDir)textures" 2&gt;nul
+xcopy /E /Y "$(ProjectDir)resources\stages" "$(OutDir)stages\" 2&gt;nul
+xcopy /E /Y "$(ProjectDir)resources\sounds" "$(OutDir)sounds\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)font\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)textures\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(SolutionDir)include\SDL2;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL2main.lib;SDL2.lib;SDL2_image.lib;SDL2_ttf.lib;SDL2_mixer.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>mkdir "$(OutDir)stages" 2&gt;nul
+mkdir "$(OutDir)sounds" 2&gt;nul
+mkdir "$(OutDir)font" 2&gt;nul
+mkdir "$(OutDir)textures" 2&gt;nul
+xcopy /E /Y "$(ProjectDir)resources\stages" "$(OutDir)stages\" 2&gt;nul
+xcopy /E /Y "$(ProjectDir)resources\sounds" "$(OutDir)sounds\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\font\kongtext.ttf" "$(OutDir)font\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\textures\texture.png" "$(OutDir)textures\" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2-2.32.4\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_image-2.8.8\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_ttf-2.24.0\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul
+xcopy /Y "$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\bin\*.dll" "$(OutDir)" 2&gt;nul</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\app.cpp" />
+    <ClCompile Include="src\appconfig.cpp" />
+    <ClCompile Include="src\spriteconfig.cpp" />
+    <ClCompile Include="src\objects\object.cpp" />
+    <ClCompile Include="src\objects\brick.cpp" />
+    <ClCompile Include="src\objects\eagle.cpp" />
+    <ClCompile Include="src\objects\bonus.cpp" />
+    <ClCompile Include="src\objects\tank\tank.cpp" />
+    <ClCompile Include="src\objects\tank\tank_effect.cpp" />
+    <ClCompile Include="src\objects\tank\bullet.cpp" />
+    <ClCompile Include="src\objects\tank\player\player.cpp" />
+    <ClCompile Include="src\objects\tank\player\player_alive_state.cpp" />
+    <ClCompile Include="src\objects\tank\player\player_creating_state.cpp" />
+    <ClCompile Include="src\objects\tank\player\player_destroyed_state.cpp" />
+    <ClCompile Include="src\objects\tank\player\player_preview_state.cpp" />
+    <ClCompile Include="src\objects\tank\enemy\enemy.cpp" />
+    <ClCompile Include="src\objects\tank\enemy\enemy_alive_state.cpp" />
+    <ClCompile Include="src\objects\tank\enemy\enemy_creating_state.cpp" />
+    <ClCompile Include="src\objects\tank\enemy\enemy_destroyed_state.cpp" />
+    <ClCompile Include="src\engine\engine.cpp" />
+    <ClCompile Include="src\engine\renderer.cpp" />
+    <ClCompile Include="src\engine\sound_manager.cpp" />
+    <ClCompile Include="src\engine\state_machine\state.cpp" />
+    <ClCompile Include="src\engine\state_machine\state_machine.cpp" />
+    <ClCompile Include="src\engine\sdl\sdl_engine.cpp" />
+    <ClCompile Include="src\engine\sdl\sdl_renderer.cpp" />
+    <ClCompile Include="src\engine\sdl\sdl_sound_manager.cpp" />
+    <ClCompile Include="src\engine\sdl\sdl_event_mapper.cpp" />
+    <ClCompile Include="src\app_state\menu.cpp" />
+    <ClCompile Include="src\app_state\stage_select.cpp" />
+    <ClCompile Include="src\app_state\scores.cpp" />
+    <ClCompile Include="src\app_state\game\game.cpp" />
+    <ClCompile Include="src\app_state\game\stage_environment.cpp" />
+    <ClCompile Include="src\app_state\game\game_starting_state.cpp" />
+    <ClCompile Include="src\app_state\game\game_playing_state.cpp" />
+    <ClCompile Include="src\app_state\game\game_pause_state.cpp" />
+    <ClCompile Include="src\app_state\game\game_game_over_state.cpp" />
+    <ClCompile Include="src\app_state\game\game_level_ending_state.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app.h" />
+    <ClInclude Include="src\appconfig.h" />
+    <ClInclude Include="src\spriteconfig.h" />
+    <ClInclude Include="src\soundconfig.h" />
+    <ClInclude Include="src\objects\object.h" />
+    <ClInclude Include="src\objects\brick.h" />
+    <ClInclude Include="src\objects\eagle.h" />
+    <ClInclude Include="src\objects\bonus.h" />
+    <ClInclude Include="src\objects\tank\tank.h" />
+    <ClInclude Include="src\objects\tank\tank_effect.h" />
+    <ClInclude Include="src\objects\tank\bullet.h" />
+    <ClInclude Include="src\objects\tank\direction.h" />
+    <ClInclude Include="src\objects\tank\moving_state.h" />
+    <ClInclude Include="src\objects\tank\player\player.h" />
+    <ClInclude Include="src\objects\tank\enemy\enemy.h" />
+    <ClInclude Include="src\engine\engine.h" />
+    <ClInclude Include="src\engine\renderer.h" />
+    <ClInclude Include="src\engine\sound_manager.h" />
+    <ClInclude Include="src\engine\interactive_component.h" />
+    <ClInclude Include="src\engine\state_machine\state.h" />
+    <ClInclude Include="src\engine\state_machine\state_machine.h" />
+    <ClInclude Include="src\engine\state_machine\context_state.h" />
+    <ClInclude Include="src\engine\sdl\sdl_engine.h" />
+    <ClInclude Include="src\engine\sdl\sdl_renderer.h" />
+    <ClInclude Include="src\engine\sdl\sdl_sound_manager.h" />
+    <ClInclude Include="src\engine\sdl\sdl_event_mapper.h" />
+    <ClInclude Include="src\engine\data\event.h" />
+    <ClInclude Include="src\engine\data\error.h" />
+    <ClInclude Include="src\engine\data\data.h" />
+    <ClInclude Include="src\engine\data\keycode.h" />
+    <ClInclude Include="src\engine\data\font_size.h" />
+    <ClInclude Include="src\app_state\appstate.h" />
+    <ClInclude Include="src\app_state\menu.h" />
+    <ClInclude Include="src\app_state\stage_select.h" />
+    <ClInclude Include="src\app_state\scores.h" />
+    <ClInclude Include="src\app_state\game\game.h" />
+    <ClInclude Include="src\app_state\game\stage_environment.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
