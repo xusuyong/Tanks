@@ -47,6 +47,9 @@ void SDLEngine::startMainLoop(OnEngineInitFunc onEngineInit, HandleEventFunc han
         m_window = SDL_CreateWindow(m_config.window_title.c_str(), SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
                                     m_config.initial_window_size.w, m_config.initial_window_size.h, SDL_WINDOW_SHOWN | SDL_WINDOW_RESIZABLE);
 
+        // 停止接收 SDL_TEXTINPUT (770) 事件，因为它会干扰文本输入事件的处理，导致无法正确识别文本输入。
+        SDL_StopTextInput();
+
         if (m_window == nullptr)
         {
             throw Error("SDL Window could not be created!", SDL_GetError());
