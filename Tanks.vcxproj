@@ -119,7 +119,6 @@ xcopy /Y "$(ProjectDir)resources\SDL\SDL2_mixer-2.8.1\x86_64-w64-mingw32\bin\*.d
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\app.cpp" />
-    <ClCompile Include="src\appconfig.cpp" />
     <ClCompile Include="src\spriteconfig.cpp" />
     <ClCompile Include="src\objects\object.cpp" />
     <ClCompile Include="src\objects\brick.cpp" />

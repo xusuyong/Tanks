@@ -3,7 +3,6 @@
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\app.cpp" />
-    <ClCompile Include="src\appconfig.cpp" />
     <ClCompile Include="src\spriteconfig.cpp" />
     <ClCompile Include="src\app_state\menu.cpp">
       <Filter>app_state</Filter>
